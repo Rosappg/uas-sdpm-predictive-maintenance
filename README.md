@@ -62,4 +62,4 @@ Data sintetis, tanpa urutan waktu atau identitas mesin. Kegagalan keausan pahat 
 Asisten AI (Claude, Anthropic) dipakai untuk menyusun kerangka kode notebook, membantu analisis tambahan, serta menata repository, dokumentasi, slide, dan draft LinkedIn. Tanggung jawab isi ada pada penulis.
 
 ## Tautan
-- Video demonstrasi: _(isi tautan)_
+- Video demonstrasi: https://youtu.be/Kq_eZC7o2uo
